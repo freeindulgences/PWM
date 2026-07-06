@@ -1,0 +1,13 @@
+﻿/Debug
+/lst
+/obj
+/.settings/*
+/*.bak
+/*.dep
+/dummy.uvgui.*
+/EventRecorderStub.scvd
+/Debug/
+/part_1/obj
+/part_1/lst
+/part_2/obj
+/part_2/lst
